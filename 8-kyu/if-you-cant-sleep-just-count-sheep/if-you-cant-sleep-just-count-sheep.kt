@@ -1,0 +1,1 @@
+fun countingSheep(num: Int): String = (1..num).joinToString("") {"$it sheep..."}
