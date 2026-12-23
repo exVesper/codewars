@@ -1,0 +1,1 @@
+fun removeChar(str: String): String = if(str.length < 3) "" else str.substring(1, str.length-1)
