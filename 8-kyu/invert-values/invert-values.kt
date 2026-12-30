@@ -1,0 +1,1 @@
+fun invert(arr: IntArray): IntArray = arr.map{-it}.toIntArray()
