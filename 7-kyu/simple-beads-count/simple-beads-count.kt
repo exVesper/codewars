@@ -1,0 +1,1 @@
+fun countRedBeads(n: Int): Int = if(n < 2) 0 else (n - 1) * 2
